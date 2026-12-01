@@ -4,7 +4,9 @@ author: "בת שבע נמדר"
 issue: 45
 kind: "שיר"
 teaser: "ילדה קטנה בתוך עולם גדול."
-order: 8
+order: 4
+image: /assets/img/pieces/nemdar-kacha.jpg
+quote: "והשתיקות הפכו למנגינות"
 ---
 ילדה קטנה בתוך
 עולם גדול

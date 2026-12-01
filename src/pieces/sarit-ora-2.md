@@ -5,8 +5,9 @@ issue: 45
 kind: "בהמשכים"
 section: "הפכה את ע(א)ורה"
 teaser: "נדודי שינה, ספירת טרקטורים, ואז: צעדים בסלון!"
-order: 12
-image: "/assets/img/pieces/sarit.jpg"
+order: 7
+image: /assets/img/pieces/sarit-2.jpg
+quote: "מורות, לא רק צריכות לבקש סליחה, הן גם רוצות. לפעמים"
 ---
 נדודי שינה. כרגיל.
 

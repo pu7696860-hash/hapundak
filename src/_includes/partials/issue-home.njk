@@ -48,7 +48,7 @@
 <section class="printband" id="download"><div class="wrap">
  <div class="pb-art">{% set cover = I.cover %}{% include "partials/hands.njk" %}</div>
  <div class="pb-txt"><h3><span class="pr-ic">{% include "partials/i-printer.njk" %}</span>גיליון {{ I.number }} להורדה ולהדפסה</h3><p>כל הגיליון בקובץ אחד, בשתי גרסאות. בצבע מלא, לקריאה במחשב או בטלפון בלי חיבור לאינטרנט, ובשחור-לבן, להדפיס בזול, לקרוא על נייר, גם בשבת, ולהשאיל לחברה נחמדת.</p>
-  <div class="btns"><a href="{{ I.pdf }}" class="btn" download>{% include "partials/i-book.njk" %} הורדת PDF בצבע מלא</a><a href="{{ I.pdf_bw }}" class="btn" download>{% include "partials/i-print.njk" %} הורדת PDF שחור-לבן</a><a href="/archive/" class="btn ghost">{% include "partials/i-book.njk" %} גיליונות קודמים</a></div></div>
+  <div class="btns">{% if I.pdf %}<a href="{{ I.pdf }}" class="btn" download>{% include "partials/i-book.njk" %} הורדת PDF בצבע מלא</a>{% endif %}{% if I.pdf_bw %}<a href="{{ I.pdf_bw }}" class="btn" download>{% include "partials/i-print.njk" %} הורדת PDF שחור-לבן</a>{% endif %}<a href="/archive/" class="btn ghost">{% include "partials/i-book.njk" %} גיליונות קודמים</a></div></div>
 </div></section>
 <section class="cats"><div class="wrap"><div class="pieces-h"><div><h3>אפשר לדפדף גם מכאן</h3><p class="sub2">לא כזה משנה, אבל מה שנוח לך 😊</p></div></div>
  <div class="tiles">

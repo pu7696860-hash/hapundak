@@ -1,0 +1,40 @@
+---
+layout: layouts/base.njk
+title: הנחיות השימוש
+nav: rules
+permalink: /hanchayot/
+eleventyExcludeFromCollections: true
+rules:
+  - t: "מקום לנשים בלבד"
+    d: "התכנים כאן מיועדים לנשים. אנא אל תציגו אותם לגברים, זה עלול לפגוע אישית בכותבות."
+  - t: "תמונות"
+    d: "אין להעלות תמונות של נשים ונערות. גם תמונות אחרות צריכות להיות צנועות וכאלה שמקובל להציג בציבור החרדי."
+  - t: "שיח מכבד"
+    d: "מדברות בנעימות ובכבוד, בלי זלזול באנשים, בקהילות או ברבנים. כל התייחסות לגדולי ישראל באה מתוך ענווה."
+  - t: "תגובות והודעות"
+    d: "התגובות וההודעות הפרטיות נמצאות בפיקוח הנהלת האתר, כדי שהשיח יישאר ברוח המקובלת."
+  - t: "בלי פרסומים חריגים"
+    d: "אין לפרסם תכנים שאינם מקובלים בציבור החרדי, תכנים בנושאים רגישים, או דרכים לעקוף סינון."
+  - t: "יצירות"
+    d: "אנחנו מאוד מעודדות התבטאות ויצירתיות, ושמחות לראות את הכישרונות שלכן! עם זאת, אין כאן המקום להעלות יצירות בנושאים בעייתיים. מתלבטת? את מוזמנת לפנות לעורכת ולשאול."
+    link: true
+  - t: "תורה בשמחה"
+    d: "שאלות ודיונים תורניים מתקבלים בברכה, כל עוד מטרתם להבין ולהעמיק, ולא להתווכח בין השקפות."
+---
+{%- set phName = "הנחיות השימוש" %}{% set phSub = "כמה עקרונות פשוטים, כדי שהפונדק יישאר מקום טוב לכולנו" -%}
+{% include "partials/pagehead.njk" %}
+<section class="rulesp"><div class="wrap">
+ <div class="rp-intro">
+  <span class="lbl">ברוכות הבאות לפונדק</span>
+  <p>הפונדק הוא מקום חם, נקי ובטוח, שאושר על ידי נטפרי. כדי לשמור עליו כזה, נשמח שתקפידו על כמה עקרונות פשוטים:</p>
+ </div>
+ <ol class="rcards">
+  {% for r in rules %}<li><span class="rn" aria-hidden="true">{{ loop.index }}</span><div><h3>{{ r.t }}</h3><p>{{ r.d }}{% if r.link %} <a href="/contact/">לפנייה לעורכת</a>{% endif %}</p></div></li>
+  {% endfor %}
+ </ol>
+ <div class="rp-close">
+  <svg viewBox="0 0 120 20" aria-hidden="true"><path d="M2 10h44M74 10h44" stroke="currentColor" stroke-width="1.4"/><path d="M60 3c-4 0-7 3-7 7s3 7 7 7 7-3 7-7" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="60" cy="10" r="2.2" fill="currentColor"/></svg>
+  <p>תודה שאתן שותפות לשמור על הפונדק מקום טוב לכולנו</p>
+  <div class="sign"><div class="av">{{ site.editor | firstLetter }}</div><div><b>{{ site.editor }}</b><span>{{ site.editor_role }}</span></div></div>
+ </div>
+</div></section>

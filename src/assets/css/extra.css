@@ -97,3 +97,64 @@
 .talk-list .tc{background:var(--m-soft);border-radius:12px;padding:12px 14px}
 .talk-list .tc b{display:block;color:var(--m-deep)}
 .talk-list .tc p{margin:.3em 0 0;white-space:pre-line;line-height:1.7}
+/* ===== piece: image + big pull quote side by side ===== */
+.rp-hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:0;margin:0 0 30px;background:var(--m-soft);transition:background .5s;box-shadow:0 30px 60px -44px rgba(40,20,10,.55)}
+.rp-hero.noimg{grid-template-columns:1fr}
+.rp-hi{margin:0;min-height:100%;aspect-ratio:4/5;overflow:hidden;background:#efe7de}
+.rp-hi img{width:100%;height:100%;object-fit:cover;display:block}
+.rp-hi.rp-book{display:grid;place-items:center;padding:18px}.rp-hi.rp-book img{width:auto;max-width:100%;height:auto;max-height:100%;object-fit:contain;box-shadow:0 14px 26px -14px rgba(0,0,0,.5)}
+.rp-q{margin:0;padding:clamp(22px,3.4vw,42px);display:flex;flex-direction:column;justify-content:center;gap:14px;position:relative;border-inline-start:4px solid var(--m-pop)}
+.rp-qm{font-family:Georgia,"Times New Roman",serif;font-size:5.4rem;line-height:.6;height:34px;color:var(--m-pop);opacity:.9}
+.rp-q p{margin:0;font-family:var(--f-display);font-weight:var(--f-dw);font-size:clamp(1.45rem,2.6vw,2.15rem);line-height:1.35;color:var(--brand-ink);text-wrap:balance}
+.rp-q cite{font-style:normal;font-size:.86rem;font-weight:600;letter-spacing:.03em;color:var(--m-deep);display:flex;align-items:center;gap:10px}
+.rp-q cite::before{content:"";width:26px;height:2px;background:var(--m-deep);opacity:.6}
+@media (max-width:640px){.rp-hero{grid-template-columns:1fr}.rp-hi{aspect-ratio:16/11}.rp-q{border-inline-start:0;border-top:4px solid var(--m-pop)}}
+@media print{.rp-hi{display:none!important}.rp-hero{display:block;box-shadow:none}.rp-q p{font-size:15pt}}
+/* boxes inside a piece */
+.ptext .p-sum{font-family:var(--f-ui);font-size:1rem;line-height:1.8;background:#f6f1eb;padding:16px 20px;margin:0 0 1.6em;border-inline-start:3px solid var(--m-deep)}
+.ptext .p-sum b{display:block;font-size:.78rem;letter-spacing:.08em;color:var(--m-deep);margin-bottom:4px}
+.ptext .p-note{font-family:var(--f-ui);font-size:1rem;line-height:1.8;background:var(--m-soft);padding:18px 22px;margin:2em 0 0;transition:background .5s}
+.ptext .p-note b{display:block;font-family:var(--f-display);font-size:1.12rem;color:var(--brand-ink);margin-bottom:6px}
+.ptext .p-note p{margin:0 0 .6em}.ptext .p-note p:last-child{margin:0}
+.ptext .p-note a,.ptext a{color:var(--m-deep);text-decoration:underline;text-underline-offset:3px}
+.ptext .q-ask{font-family:var(--f-display);font-weight:700;font-size:1.18rem;line-height:1.5;color:var(--m-deep);margin:1.6em 0 .5em;padding-inline-start:14px;border-inline-start:3px solid var(--m-pop)}
+.ptext h3{font-family:var(--f-display);font-size:1.35rem;margin:1.6em 0 .4em;color:var(--brand-ink)}
+.ptext ul{margin:0 0 1em;padding-inline-start:1.2em}.ptext li{margin:.2em 0}
+.ptext .p-list{display:flex;flex-wrap:wrap;gap:8px;font-family:var(--f-ui);margin:0 0 1.4em}
+.ptext .p-list b{flex-basis:100%;font-size:.78rem;letter-spacing:.08em;color:var(--mute)}
+.ptext .p-list span{background:#fff;border:1px solid var(--hair);padding:4px 12px;font-size:.95rem}
+.ptext .p-win{display:grid;grid-template-columns:1fr 1fr;gap:12px;font-family:var(--f-ui);margin:0 0 1.4em}
+.ptext .p-win>div{background:#fff;border:1px solid var(--hair);border-top:3px solid var(--m-pop);padding:16px 18px}
+.ptext .p-win small{display:block;font-size:.78rem;font-weight:700;letter-spacing:.06em;color:var(--m-pop)}
+.ptext .p-win b{display:block;font-family:var(--f-display);font-size:1.35rem;color:var(--brand-ink);margin:2px 0 6px}
+.ptext .p-win p{margin:0;font-size:.98rem;line-height:1.7;color:#4a3d34}
+@media (max-width:560px){.ptext .p-win{grid-template-columns:1fr}}
+.ptext .p-card{display:grid;justify-items:center;gap:12px;text-align:center;margin:0}
+.ptext .p-card img{width:min(100%,380px);box-shadow:0 24px 40px -26px rgba(0,0,0,.6)}
+.ptext .p-card p{margin:6px 0 0;font-family:var(--f-display);font-weight:var(--f-dw);font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand-ink)}
+.ptext .p-card small{font-family:var(--f-ui);color:var(--mute);font-size:.85rem}
+.talk-note a{color:var(--m-deep);text-decoration:underline;text-underline-offset:3px}
+/* ===== usage guidelines page ===== */
+.rulesp .wrap{padding-block:clamp(34px,5vw,64px);max-width:980px}
+.rp-intro{max-width:640px;display:grid;gap:10px;margin-bottom:28px}
+.rp-intro p{margin:0;font-family:"Noto Serif Hebrew",serif;font-size:1.18rem;line-height:1.9}
+.rcards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.rcards li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;align-items:start;background:#fff;border:1px solid var(--hair);padding:20px 22px;transition:transform .25s,box-shadow .25s}
+.rcards li:hover{transform:translateY(-2px);box-shadow:0 18px 34px -26px rgba(40,20,10,.55)}
+.rcards li:last-child:nth-child(odd){grid-column:1/-1}
+.rn{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--m-soft);color:var(--m-deep);font-family:var(--f-display);font-weight:var(--f-dw);font-size:1.35rem;box-shadow:inset 0 0 0 2px var(--m-mid);transition:background .5s}
+.rcards h3{font-size:1.28rem;margin:4px 0 6px}
+.rcards p{margin:0;font-size:1rem;line-height:1.75;color:#4a3d34}
+.rcards a{color:var(--m-deep);font-weight:600;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.rp-close{display:grid;justify-items:center;gap:12px;text-align:center;margin-top:40px;color:var(--m-pop)}
+.rp-close svg{width:120px;height:20px}
+.rp-close p{margin:0;font-family:var(--f-display);font-weight:var(--f-dw);font-size:clamp(1.3rem,2.6vw,1.8rem);color:var(--brand-ink);text-wrap:balance}
+.rp-close .sign{color:var(--ink);text-align:right}
+@media (max-width:720px){.rcards{grid-template-columns:1fr}.rcards li{grid-template-columns:44px minmax(0,1fr);padding:16px}.rn{width:40px;height:40px;font-size:1.15rem}}
+/* main menu: keep it on one line on laptops, tidy wrap on smaller screens */
+.menu .wrap{column-gap:clamp(12px,2.1vw,28px);row-gap:6px}
+/* hero image fills its column without pushing into the quote */
+.rp-hi{position:relative;aspect-ratio:auto;min-height:360px;min-width:0}
+.rp-hi img{position:absolute;inset:0}
+.rp-hi.rp-book{padding:0}.rp-hi.rp-book img{inset:18px;width:calc(100% - 36px);height:calc(100% - 36px);max-height:none;object-fit:contain;box-shadow:none;filter:drop-shadow(0 14px 18px rgba(0,0,0,.35))}
+@media (max-width:640px){.rp-hi{min-height:0;aspect-ratio:16/11}}
