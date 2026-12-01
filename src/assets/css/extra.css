@@ -130,7 +130,7 @@
 .ptext .p-win p{margin:0;font-size:.98rem;line-height:1.7;color:#4a3d34}
 @media (max-width:560px){.ptext .p-win{grid-template-columns:1fr}}
 .ptext .p-card{display:grid;justify-items:center;gap:12px;text-align:center;margin:0}
-.ptext .p-card img{width:min(100%,380px);box-shadow:0 24px 40px -26px rgba(0,0,0,.6)}
+.ptext .p-card img{width:min(100%,560px);box-shadow:0 24px 40px -26px rgba(0,0,0,.6)}
 .ptext .p-card p{margin:6px 0 0;font-family:var(--f-display);font-weight:var(--f-dw);font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand-ink)}
 .ptext .p-card small{font-family:var(--f-ui);color:var(--mute);font-size:.85rem}
 .talk-note a{color:var(--m-deep);text-decoration:underline;text-underline-offset:3px}
@@ -153,8 +153,17 @@
 @media (max-width:720px){.rcards{grid-template-columns:1fr}.rcards li{grid-template-columns:44px minmax(0,1fr);padding:16px}.rn{width:40px;height:40px;font-size:1.15rem}}
 /* main menu: keep it on one line on laptops, tidy wrap on smaller screens */
 .menu .wrap{column-gap:clamp(12px,2.1vw,28px);row-gap:6px}
+/* main menu: keep it on one line on laptops, tidy wrap on smaller screens */
+.menu .wrap{column-gap:clamp(12px,2.1vw,28px);row-gap:6px}
 /* hero image fills its column without pushing into the quote */
 .rp-hi{position:relative;aspect-ratio:auto;min-height:360px;min-width:0}
 .rp-hi img{position:absolute;inset:0}
 .rp-hi.rp-book{padding:0}.rp-hi.rp-book img{inset:18px;width:calc(100% - 36px);height:calc(100% - 36px);max-height:none;object-fit:contain;box-shadow:none;filter:drop-shadow(0 14px 18px rgba(0,0,0,.35))}
 @media (max-width:640px){.rp-hi{min-height:0;aspect-ratio:16/11}}
+/* hero image: always shown whole, in its own proportions (no cropping, no stretching) */
+.rp-hero{align-items:center}
+.rp-hi,.rp-hi.rp-book{position:static;aspect-ratio:auto;min-height:0;min-width:0;height:auto;padding:0;display:block;background:transparent;overflow:visible}
+.rp-hi img,.rp-hi.rp-book img{position:static;display:block;width:100%;height:auto;max-width:100%;max-height:none;object-fit:fill;inset:auto;box-shadow:none;filter:none}
+.rp-q{align-self:stretch}
+@media (max-width:640px){.rp-hi{aspect-ratio:auto}}
+@media (max-width:640px){.rp-hi{background:var(--m-soft)}.rp-hi img,.rp-hi.rp-book img{width:auto;max-width:100%;max-height:62vh;margin:0 auto}}
