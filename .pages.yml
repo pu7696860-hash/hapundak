@@ -123,14 +123,15 @@ content:
         list: true
         fields:
           - name: piece
-            label: "על איזו יצירה"
+            label: "על איזו יצירה (לתגובה על יצירה)"
             type: reference
-            required: true
+            required: false
             options:
               collection: pieces
               search: "title"
               value: "{title} ({author})"
               label: "{title} ({author}) · גיליון {issue}"
+          - { name: page, label: "או: תגובה על דבר העורכת / עמוד אחר (להעתיק מהמייל את מה שכתוב בשורה ״העמוד״, למשל: גיליון 45)", type: string }
           - { name: name, label: "שם או כינוי של המגיבה", type: string, required: true }
           - { name: text, label: "התגובה (אפשר להעתיק מהמייל)", type: text, required: true }
 
